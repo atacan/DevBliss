@@ -1,8 +1,8 @@
+import BlissTheme
 import ClipboardClient
 import ComposableArchitecture
 import SplitView
 import SwiftUI
-import Theme
 
 public struct InputOutputEditorsReducer: ReducerProtocol {
     public init() {}
