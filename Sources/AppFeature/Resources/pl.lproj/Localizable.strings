@@ -1,0 +1,94 @@
+/* icon next to the tool name on the sidebar */
+"(.*)" = "(.*)";
+
+/* icon next to the tool name on the sidebar */
+"{.,}" = "{.,}";
+
+/* No comment provided by engineer. */
+"%@  Choose a tool from the Sidebar" = "%@ Wybierz narzędzie z paska bocznego";
+
+/* icon next to the tool name on the sidebar */
+"<>" = "<>";
+
+/* icon next to the tool name on the sidebar */
+"Aa" = "Aa";
+
+/* navigation title on top of the window */
+"Change prefix or suffix of each line" = "Zmień prefiks lub sufiks każdej linii";
+
+/* No comment provided by engineer. */
+"Choose a tool from the Sidebar" = "Wybierz narzędzie z panelu bocznego";
+
+/* navigation title on top of the window */
+"Convert case of list of words" = "Przekształć wielkość liter listy słów";
+
+/* a navigationTitle */
+"Convert Html code to a DSL in Swift" = "Przekonwertuj kod HTML na DSL w języku Swift";
+
+/* sidebar section name for a group of tools */
+"Converters" = "Konwertery";
+
+/* sidebar section name for a group of tools */
+"File" = "Plik";
+
+/* tool name on the sidebar */
+"File Search" = "Wyszukiwanie plików";
+
+/* No comment provided by engineer. */
+"Format and Highlight Json" = "Formatuj i podświetl JSON";
+
+/* navigation title on top of the window */
+"Format Swift code" = "Kod Swift format";
+
+/* sidebar section name for a group of tools */
+"Formatters" = "Formatery";
+
+/* navigation title on top of the window */
+"Generate UUIDs" = "Generuj UUID-y";
+
+/* sidebar section name for a group of tools */
+"Generators" = "Generatory";
+
+/* tool name on the sidebar */
+"Html to Swift" = "Html do Swift";
+
+/* sidebar name for the tool */
+"Json" = "Json";
+
+/* tool name on the sidebar */
+"Prefix Suffix" = "Prefiks Sufiks";
+
+/* No comment provided by engineer. */
+"Pretty print and Highlight Json" = "Pretty print i podświetlaj Json";
+
+/* No comment provided by engineer. */
+"Pretty print Swift code" = "Piękne drukowanie kodu Swift";
+
+/* navigation title on top of the window
+   tool name on the sidebar */
+"Regex Matches" = "Wzorce wyrażeń regularnych";
+
+/* No comment provided by engineer. */
+"Replace and add prefix or suffix to each line" = "Zastąp i dodaj prefiks lub sufiks do każdej linii";
+
+/* navigation title on top of the window */
+"Search inside files" = "Przeszukaj wewnątrz plików";
+
+/* No comment provided by engineer. */
+"Sidebar with the list of tools" = "Pasek boczny z listą narzędzi";
+
+/* sidebar name for the tool */
+"Swift" = "Swift";
+
+/* tool name on the sidebar */
+"Text Case" = "Text Case";
+
+/* No comment provided by engineer. */
+"Toggle sidebar" = "Przełącz panel boczny";
+
+/* No comment provided by engineer. */
+"Toggle sidebar (Command+Shift+L)" = "Włącz/Wyłącz pasek boczny (Command+Shift+L)";
+
+/* icon next to the tool name on the sidebar */
+"UUID" = "UUID";
+

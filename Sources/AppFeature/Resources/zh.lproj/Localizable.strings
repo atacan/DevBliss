@@ -1,16 +1,16 @@
-/* No comment provided by engineer. */
+/* icon next to the tool name on the sidebar */
 "(.*)" = "(.*)";
 
-/* No comment provided by engineer. */
+/* icon next to the tool name on the sidebar */
 "{.,}" = "{.,}";
 
 /* No comment provided by engineer. */
 "%@  Choose a tool from the Sidebar" = "%@ 请选择一个工具从侧边栏";
 
-/* No comment provided by engineer. */
+/* icon next to the tool name on the sidebar */
 "<>" = "<>";
 
-/* No comment provided by engineer. */
+/* icon next to the tool name on the sidebar */
 "Aa" = "Aa";
 
 /* navigation title on top of the window */
@@ -89,6 +89,6 @@
 /* No comment provided by engineer. */
 "Toggle sidebar (Command+Shift+L)" = "切换侧边栏（Command+Shift+L）";
 
-/* No comment provided by engineer. */
+/* icon next to the tool name on the sidebar */
 "UUID" = "UUID";
 
