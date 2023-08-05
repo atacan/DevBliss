@@ -1,0 +1,90 @@
+/* No comment provided by engineer. */
+" " = " ";
+
+/* value of a numeric input value for voice-over */
+"(Int(viewStore.alternationProbability * 100))%" = "(Int(viewStore.alternationProbability * 100))%";
+
+/* value of a numeric input value for voice-over */
+"(viewStore.maxLength)" = "(viewStore.maxLength)";
+
+/* value of a numeric input value for voice-over */
+"(viewStore.minLength)" = "(viewStore.minLength)";
+
+/* value of a numeric input value for voice-over */
+"(viewStore.numberOfNames)" = "(viewStore.numberOfNames)";
+
+/* No comment provided by engineer. */
+"Add to (title)" = "Aggiungi a (titolo)";
+
+/* No comment provided by engineer. */
+"Alternating Vowels Consonants" = "Vocali consonanti alternanti";
+
+/* No comment provided by engineer. */
+"Alternation Probability" = "Probabilità di alternanza";
+
+/* No comment provided by engineer. */
+"Consonants" = "Consonanti";
+
+/* No comment provided by engineer. */
+"Count" = "Contare";
+
+/* No comment provided by engineer. */
+"Delete from (title)" = "Elimina da (titolo)";
+
+/* No comment provided by engineer. */
+"Generate" = "Generare";
+
+/* No comment provided by engineer. */
+"Generate names (Cmd+Return)" = "Genera nomi (Cmd+Return)";
+
+/* No comment provided by engineer. */
+"Letter" = "Letter";
+
+/* No comment provided by engineer. */
+"Max. length" = "Lunghezza massima";
+
+/* No comment provided by engineer. */
+"Maximum length of the names" = "Lunghezza massima dei nomi";
+
+/* No comment provided by engineer. */
+"Min. length" = "Lunghezza minima";
+
+/* No comment provided by engineer. */
+"minimum length for the names" = "lunghezza minima per i nomi";
+
+/* No comment provided by engineer. */
+"Minimum length of the names" = "Lunghezza minima dei nomi";
+
+/* No comment provided by engineer. */
+"Number of names" = "Numero di nomi";
+
+/* No comment provided by engineer. */
+"Prefix Suffix" = "Prefisso Suffisso";
+
+/* No comment provided by engineer. */
+"Prefixes" = "Prefissi";
+
+/* No comment provided by engineer. */
+"Probabilistic" = "Probabilistico";
+
+/* No comment provided by engineer. */
+"Probability of switching vowel or consonant" = "Probabilità di cambiare vocale o consonante";
+
+/* No comment provided by engineer. */
+"Separator" = "Separatore";
+
+/* No comment provided by engineer. */
+"string to be used to split input into a list" = "stringa da utilizzare per dividere l'input in una lista";
+
+/* No comment provided by engineer. */
+"Suffixes" = "Suffissi";
+
+/* No comment provided by engineer. */
+"the probability of alternating between vowel and consonant when generating the next letter" = "la probabilità di alternanza tra vocale e consonante quando si genera la prossima lettera";
+
+/* No comment provided by engineer. */
+"Vowels" = "Vocali";
+
+/* No comment provided by engineer. */
+"Weight" = "Peso";
+

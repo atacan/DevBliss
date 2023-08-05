@@ -1,0 +1,90 @@
+/* No comment provided by engineer. */
+" " = " ";
+
+/* value of a numeric input value for voice-over */
+"(Int(viewStore.alternationProbability * 100))%" = "(Int(viewStore.alternationProbability * 100))%";
+
+/* value of a numeric input value for voice-over */
+"(viewStore.maxLength)" = "(viewStore.maxLength)";
+
+/* value of a numeric input value for voice-over */
+"(viewStore.minLength)" = "(viewStore.minLength)";
+
+/* value of a numeric input value for voice-over */
+"(viewStore.numberOfNames)" = "(viewStore.numberOfNames)";
+
+/* No comment provided by engineer. */
+"Add to (title)" = "Dodaj do";
+
+/* No comment provided by engineer. */
+"Alternating Vowels Consonants" = "Zmienna samogłoski spółgłoski";
+
+/* No comment provided by engineer. */
+"Alternation Probability" = "Prawdopodobieństwo alternatywy";
+
+/* No comment provided by engineer. */
+"Consonants" = "Spółgłoski";
+
+/* No comment provided by engineer. */
+"Count" = "Licznik";
+
+/* No comment provided by engineer. */
+"Delete from (title)" = "Usuń z (tytuł)";
+
+/* No comment provided by engineer. */
+"Generate" = "Generuj";
+
+/* No comment provided by engineer. */
+"Generate names (Cmd+Return)" = "Generuj nazwy (Cmd+Return)";
+
+/* No comment provided by engineer. */
+"Letter" = "List";
+
+/* No comment provided by engineer. */
+"Max. length" = "Maksymalna długość";
+
+/* No comment provided by engineer. */
+"Maximum length of the names" = "Maksymalna długość nazw";
+
+/* No comment provided by engineer. */
+"Min. length" = "Min. długość";
+
+/* No comment provided by engineer. */
+"minimum length for the names" = "minimalna długość dla nazw";
+
+/* No comment provided by engineer. */
+"Minimum length of the names" = "Minimalna długość nazw";
+
+/* No comment provided by engineer. */
+"Number of names" = "Liczba nazw";
+
+/* No comment provided by engineer. */
+"Prefix Suffix" = "Prefix Suffix";
+
+/* No comment provided by engineer. */
+"Prefixes" = "Przedrostki";
+
+/* No comment provided by engineer. */
+"Probabilistic" = "Prawdopodobieństwo";
+
+/* No comment provided by engineer. */
+"Probability of switching vowel or consonant" = "Prawdopodobieństwo zmiany samogłoski lub spółgłoski";
+
+/* No comment provided by engineer. */
+"Separator" = "Separator";
+
+/* No comment provided by engineer. */
+"string to be used to split input into a list" = "ciąg do podziału wejścia na listę";
+
+/* No comment provided by engineer. */
+"Suffixes" = "Przyrostki";
+
+/* No comment provided by engineer. */
+"the probability of alternating between vowel and consonant when generating the next letter" = "prawdopodobieństwo alteracji między samogłoską a spółgłoską podczas generowania następnego znaku";
+
+/* No comment provided by engineer. */
+"Vowels" = "Samogłoski";
+
+/* No comment provided by engineer. */
+"Weight" = "Waga";
+
